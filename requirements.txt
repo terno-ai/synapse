@@ -1,0 +1,8 @@
+# Core
+anthropic>=0.40.0
+numpy>=1.24.0
+
+# Embedding backends (install one or more)
+# sentence-transformers>=2.7.0   # local, no API key needed
+# voyageai>=0.2.0                # Anthropic's recommended embedding partner
+# openai>=1.0.0                  # OpenAI embeddings
